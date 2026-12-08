@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>책을 읽고 감정 단어 복습하기 | 별일 없는 날에 일기 쓰기</title>
-<meta name="description" content="『별일 없는 날에 일기 쓰기』 38~39쪽 기분 좋은 감정 단어 12개를 일기요정과 함께 복습해요.">
-<meta property="og:title" content="책을 읽고 감정 단어 복습하기">
-<meta property="og:description" content="일기요정과 함께 기분 좋은 감정 단어 12개를 복습해요. 『별일 없는 날에 일기 쓰기』(사계절)">
-<meta property="og:image" content="https://yanggam77.github.io/diary-emotion-words/assets/og.jpg">
+<title>기분 좋은 감정 단어 익히기 | 별일 없는 날에 일기 쓰기</title>
+<meta name="description" content="『별일 없는 날에 일기 쓰기』 38~39쪽 기분 좋은 감정 단어 12개를 일기요정과 함께 익혀요.">
+<meta property="og:title" content="기분 좋은 감정 단어 익히기">
+<meta property="og:description" content="일기요정과 함께 기분 좋은 감정 단어 12개를 익혀요. 『별일 없는 날에 일기 쓰기』(사계절)">
+<meta property="og:image" content="https://yanggam77.github.io/diary-emotion-words/assets/og.jpg?v=2">
 <meta property="og:url" content="https://yanggam77.github.io/diary-emotion-words/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -155,12 +155,12 @@
     <!-- 0. 시작 -->
     <section class="screen on" id="s-start">
       <p class="center" style="margin:6px 0 0"><span class="booktag">『별일 없는 날에 일기 쓰기』 38~39쪽</span></p>
-      <h1>책을 읽고<br>감정 단어 복습하기</h1>
-      <p class="sub">기분 좋은 감정 단어들 ①</p>
+      <h1>기분 좋은<br>감정 단어 익히기</h1>
+      <p class="sub">책을 읽고 일기요정과 함께 익혀요</p>
       <img class="fairy-start" src="assets/fairy.png" alt="연필을 든 일기요정">
       <div class="bubble">
         “재미있었다.” 말고 내 마음에 <b>딱 맞는 말</b>, 얼마나 알고 있나요?
-        일기요정과 함께 기분 좋은 감정 단어 <b>12개</b>를 복습해 봐요!
+        일기요정과 함께 기분 좋은 감정 단어 <b>12개</b>를 익혀 봐요!
       </div>
       <div class="steps">
         <div><b>1 점검</b>아는 단어<br>골라 보기</div>
@@ -232,7 +232,7 @@
 
     <!-- 4. 결과 -->
     <section class="screen" id="s-done">
-      <h2 class="center" style="margin-top:2px">감정 단어 복습 완료!</h2>
+      <h2 class="center" style="margin-top:2px">감정 단어 익히기 완료!</h2>
       <div class="stat">
         <div><b id="stKnow">0</b>원래 알던 단어</div>
         <div><b id="stNew">0</b>새로 만난 단어</div>
@@ -468,7 +468,7 @@ function showDone(){
   });
   $("#diary").innerHTML = "";
   $("#moreQuiz").style.display = st.qDone.length < 12 ? "block" : "none";
-  show("s-done", "복습 완료", 1);
+  show("s-done", "익히기 완료", 1);
   confetti(60);
 }
 $("#moreQuiz").onclick = () => startQuiz();
